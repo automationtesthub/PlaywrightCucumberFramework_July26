@@ -20,8 +20,7 @@ Before(async function (this: CustomWorld, scenario) {
     // Read Excel
     const reader = new ExcelReader();
     const testdata = reader.getTestData(this.scenarioName);
- // VERY IMPORTANT
-    this.dt = testdata;
+    this.dt = testdata ?? {};
 
     console.log(
         "this.dt:",

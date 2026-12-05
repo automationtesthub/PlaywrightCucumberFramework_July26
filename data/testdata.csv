@@ -1,7 +1,18 @@
-TestCase,username,password
-TC01,admin,admin123
-TC02,admin,admin
-TC03,,
-TC04,invaliduser,admin
-TC05,admin,invalidpassword
-TC06,,
+TestCase,username,password,expectedResult
+TC01,admin,admin123,Successful login
+TC02,admin,admin,Invalid login
+TC03,, ,Empty mandatory fields
+TC04,invaliduser,admin,Invalid username
+TC05,admin,invalidpassword,Invalid password
+TC06,, ,Empty mandatory fields
+LOGIN_AC01,dummyuser@example.com,DummyPass@123,Login page displayed
+LOGIN_AC02,dummyuser@example.com,DummyPass@123,Successful login
+LOGIN_AC03,dummy-unregistered-user,DummyPass@123,Invalid username rejected
+LOGIN_AC04,dummyuser@example.com,WrongPassword@123,Invalid password rejected
+LOGIN_AC05,, ,Mandatory validation shown
+LOGIN_AC06,dummyuser@example.com,DummyPass@123,Remember Me enabled
+LOGIN_AC07,, ,Forgot Password page opened
+LOGIN_AC08,,DummyPass@123,Password toggle works
+LOGIN_AC09,dummy-locked-user,wrongPassword,Account lockout displayed
+LOGIN_AC10,dummyuser@example.com,DummyPass@123,Logout invalidates session
+LOGIN_AC11,sql_injection_payload,xss_script_payload,Malicious payload blocked

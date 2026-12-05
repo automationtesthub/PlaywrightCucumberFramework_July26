@@ -4,6 +4,1022 @@
     "elements": [
       {
         "description": "",
+        "id": "reqres-api-testing;api_tc01_list_all_users",
+        "keyword": "Scenario",
+        "line": 6,
+        "name": "API_TC01_List_all_users",
+        "steps": [
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "endpoint",
+            "match": {
+              "location": "step-definitions\\apiSteps.ts:28"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "user perform GET operation",
+            "match": {
+              "location": "step-definitions\\apiSteps.ts:34"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "user can validate status code",
+            "match": {
+              "location": "step-definitions\\apiSteps.ts:134"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "validate email",
+            "match": {
+              "location": "step-definitions\\apiSteps.ts:148"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "reqres-api-testing;api_tc02_list_all_users",
+        "keyword": "Scenario Outline",
+        "line": 20,
+        "name": "API_TC02_List_all_users",
+        "steps": [
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 14,
+            "name": "endpoint \"/api/users?page=1\"",
+            "match": {
+              "location": "step-definitions\\apiSteps.ts:22"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 15,
+            "name": "user perform GET operation",
+            "match": {
+              "location": "step-definitions\\apiSteps.ts:34"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 16,
+            "name": "user can validate status code as \"200\"",
+            "match": {
+              "location": "step-definitions\\apiSteps.ts:130"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 17,
+            "name": "validate email is \"george.bluth@reqres.in\"",
+            "match": {
+              "location": "step-definitions\\apiSteps.ts:140"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "reqres-api-testing;api_tc02_list_all_users",
+        "keyword": "Scenario Outline",
+        "line": 21,
+        "name": "API_TC02_List_all_users",
+        "steps": [
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 14,
+            "name": "endpoint \"/api/users?page=2\"",
+            "match": {
+              "location": "step-definitions\\apiSteps.ts:22"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 15,
+            "name": "user perform GET operation",
+            "match": {
+              "location": "step-definitions\\apiSteps.ts:34"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 16,
+            "name": "user can validate status code as \"200\"",
+            "match": {
+              "location": "step-definitions\\apiSteps.ts:130"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 17,
+            "name": "validate email is \"michael.lawson@reqres.in\"",
+            "match": {
+              "location": "step-definitions\\apiSteps.ts:140"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "reqres-api-testing;api_tc03_list_single_user",
+        "keyword": "Scenario",
+        "line": 24,
+        "name": "API_TC03_List_single_user",
+        "steps": [
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 25,
+            "name": "endpoint",
+            "match": {
+              "location": "step-definitions\\apiSteps.ts:28"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 26,
+            "name": "user perform GET operation",
+            "match": {
+              "location": "step-definitions\\apiSteps.ts:34"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 27,
+            "name": "user can validate status code",
+            "match": {
+              "location": "step-definitions\\apiSteps.ts:134"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 28,
+            "name": "validate email is for single user",
+            "match": {
+              "location": "step-definitions\\apiSteps.ts:153"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "reqres-api-testing;api_tc04_delete_user",
+        "keyword": "Scenario",
+        "line": 31,
+        "name": "API_TC04_delete_user",
+        "steps": [
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 32,
+            "name": "endpoint",
+            "match": {
+              "location": "step-definitions\\apiSteps.ts:28"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 33,
+            "name": "user perform DELETE operation",
+            "match": {
+              "location": "step-definitions\\apiSteps.ts:86"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 34,
+            "name": "user can validate status code",
+            "match": {
+              "location": "step-definitions\\apiSteps.ts:134"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "reqres-api-testing;api_tc05_create_user",
+        "keyword": "Scenario",
+        "line": 37,
+        "name": "API_TC05_create_user",
+        "steps": [
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 38,
+            "name": "endpoint",
+            "match": {
+              "location": "step-definitions\\apiSteps.ts:28"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 39,
+            "name": "user perform POST operation",
+            "match": {
+              "location": "step-definitions\\apiSteps.ts:42"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 40,
+            "name": "user can validate status code",
+            "match": {
+              "location": "step-definitions\\apiSteps.ts:134"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 41,
+            "name": "validate name and job",
+            "match": {
+              "location": "step-definitions\\apiSteps.ts:157"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "reqres-api-testing;api_tc06_update_user",
+        "keyword": "Scenario",
+        "line": 45,
+        "name": "API_TC06_update_user",
+        "steps": [
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 46,
+            "name": "endpoint",
+            "match": {
+              "location": "step-definitions\\apiSteps.ts:28"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 47,
+            "name": "user perform PUT operation",
+            "match": {
+              "location": "step-definitions\\apiSteps.ts:57"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 48,
+            "name": "user can validate status code",
+            "match": {
+              "location": "step-definitions\\apiSteps.ts:134"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 49,
+            "name": "validate name and job",
+            "match": {
+              "location": "step-definitions\\apiSteps.ts:157"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@api",
+            "line": 44
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "reqres-api-testing;api_tc07_partial_update_user",
+        "keyword": "Scenario",
+        "line": 52,
+        "name": "API_TC07_partial_update_user",
+        "steps": [
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 53,
+            "name": "endpoint",
+            "match": {
+              "location": "step-definitions\\apiSteps.ts:28"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 54,
+            "name": "user perform PATCH operation",
+            "match": {
+              "location": "step-definitions\\apiSteps.ts:72"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 55,
+            "name": "user can validate status code",
+            "match": {
+              "location": "step-definitions\\apiSteps.ts:134"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 56,
+            "name": "validate job",
+            "match": {
+              "location": "step-definitions\\apiSteps.ts:162"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@api",
+            "line": 51
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "reqres-api-testing;api_tc08_mock_user_response",
+        "keyword": "Scenario",
+        "line": 59,
+        "name": "API_TC08_mock_user_response",
+        "steps": [
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 60,
+            "name": "endpoint \"/api/users/2\"",
+            "match": {
+              "location": "step-definitions\\apiSteps.ts:22"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 61,
+            "name": "user perform mocked GET operation",
+            "match": {
+              "location": "step-definitions\\apiSteps.ts:93"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 62,
+            "name": "user can validate status code as \"200\"",
+            "match": {
+              "location": "step-definitions\\apiSteps.ts:130"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 63,
+            "name": "validate mocked email is \"mock.user@reqres.in\"",
+            "match": {
+              "location": "step-definitions\\apiSteps.ts:144"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@api2",
+            "line": 58
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "reqres-api-testing",
+    "line": 3,
+    "keyword": "Feature",
+    "name": "Reqres API Testing",
+    "tags": [],
+    "uri": "features\\api.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "lead-functionality;lead-creation-with-step-paramters",
+        "keyword": "Scenario",
+        "line": 5,
+        "name": "lead creation with step paramters",
+        "steps": [
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "user should be on login page",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:7"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "user enters the valid credentials",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:15"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "lastname",
+                      "company"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Modi",
+                      "BJP"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Gandhi",
+                      "Congress"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Shah",
+                      "BJP"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "When ",
+            "line": 8,
+            "name": "user enter the lastname as \"<lastname>\" and company as \"<company>\" and click on save button",
+            "match": {
+              "location": "step-definitions\\leadSteps.ts:9"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@lead",
+            "line": 4
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "lead-functionality;tc03_lead_with_mandatory_fields",
+        "keyword": "Scenario Outline",
+        "line": 16,
+        "name": "TC03_lead_with_mandatory_fields",
+        "steps": [
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 17,
+            "name": "user should be on login page",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:7"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 18,
+            "name": "user enters the valid credentials",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:15"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 19,
+            "name": "user click on new lead link",
+            "match": {
+              "location": "step-definitions\\leadSteps.ts:34"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 20,
+            "name": "enter lastname and company name and click on save button",
+            "match": {
+              "location": "step-definitions\\leadSteps.ts:39"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 21,
+            "name": "lead should be created successfully",
+            "match": {
+              "location": "step-definitions\\leadSteps.ts:43"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@ankita",
+            "line": 15
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "lead-functionality",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "lead functionality",
+    "tags": [],
+    "uri": "features\\lead.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "login-functionality;tc01_valid_login",
+        "keyword": "Scenario",
+        "line": 9,
+        "name": "TC01_valid_login",
+        "steps": [
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "user should be on login page",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:7"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 10,
+            "name": "user enters the valid credentials",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:15"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "user should be navigated to home page",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:64"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "user can see the logout link",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:68"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@abc",
+            "line": 8
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
         "id": "login-functionality;tc02_invalid_login",
         "keyword": "Scenario",
         "line": 16,
@@ -11,68 +1027,68 @@
         "steps": [
           {
             "result": {
-              "status": "passed",
-              "duration": 383938400
+              "status": "skipped",
+              "duration": 0
             },
             "keyword": "Before",
             "hidden": true
           },
           {
             "result": {
-              "status": "passed",
-              "duration": 226451900
+              "status": "skipped",
+              "duration": 0
             },
             "arguments": [],
             "keyword": "Given ",
             "line": 5,
             "name": "user should be on login page",
             "match": {
-              "location": "step-definitions\\loginSteps.ts:12"
+              "location": "step-definitions\\loginSteps.ts:7"
             }
           },
           {
             "result": {
-              "status": "passed",
-              "duration": 2336526899
+              "status": "skipped",
+              "duration": 0
             },
             "arguments": [],
             "keyword": "When ",
             "line": 17,
             "name": "user enters the invalid credentials",
             "match": {
-              "location": "step-definitions\\loginSteps.ts:41"
+              "location": "step-definitions\\loginSteps.ts:21"
             }
           },
           {
             "result": {
-              "status": "passed",
-              "duration": 4574199
+              "status": "skipped",
+              "duration": 0
             },
             "arguments": [],
             "keyword": "Then ",
             "line": 18,
             "name": "user should be navigated to login page",
             "match": {
-              "location": "step-definitions\\loginSteps.ts:50"
+              "location": "step-definitions\\loginSteps.ts:72"
             }
           },
           {
             "result": {
-              "status": "passed",
-              "duration": 1192000
+              "status": "skipped",
+              "duration": 0
             },
             "arguments": [],
             "keyword": "And ",
             "line": 19,
             "name": "user can see the login error message",
             "match": {
-              "location": "step-definitions\\loginSteps.ts:55"
+              "location": "step-definitions\\loginSteps.ts:76"
             }
           },
           {
             "result": {
-              "status": "passed",
-              "duration": 275599
+              "status": "skipped",
+              "duration": 0
             },
             "keyword": "After",
             "hidden": true
@@ -85,6 +1101,282 @@
           }
         ],
         "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;invalid-login-with-different-set-of-data",
+        "keyword": "Scenario Outline",
+        "line": 31,
+        "name": "Invalid login with different set of data",
+        "steps": [
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "user should be on login page",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:7"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 25,
+            "name": "user enters the userid as \"admin1\" and password as \"pwd1\" invalid credentials",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:131"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 26,
+            "name": "user should be navigated to login page",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:72"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 27,
+            "name": "user can see the login error message",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:76"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 28,
+            "name": "close the browser",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:135"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;invalid-login-with-different-set-of-data",
+        "keyword": "Scenario Outline",
+        "line": 32,
+        "name": "Invalid login with different set of data",
+        "steps": [
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "user should be on login page",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:7"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 25,
+            "name": "user enters the userid as \"admin2\" and password as \"pwd2\" invalid credentials",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:131"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 26,
+            "name": "user should be navigated to login page",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:72"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 27,
+            "name": "user can see the login error message",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:76"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 28,
+            "name": "close the browser",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:135"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;invalid-login-with-different-set-of-data",
+        "keyword": "Scenario Outline",
+        "line": 33,
+        "name": "Invalid login with different set of data",
+        "steps": [
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "user should be on login page",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:7"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 25,
+            "name": "user enters the userid as \"admin3\" and password as \"pwd3\" invalid credentials",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:131"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 26,
+            "name": "user should be navigated to login page",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:72"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 27,
+            "name": "user can see the login error message",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:76"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 28,
+            "name": "close the browser",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:135"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
       }
     ],
     "id": "login-functionality",
@@ -93,5 +1385,885 @@
     "name": "Login Functionality",
     "tags": [],
     "uri": "features\\login.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "secure-login-functionality;ac02-successful-login-with-valid-registered-credentials",
+        "keyword": "Scenario",
+        "line": 6,
+        "name": "AC02 Successful login with valid registered credentials",
+        "steps": [
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user is on the login page",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:11"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "user enters valid username \"dummyuser@example.com\" and password \"DummyPass@123\"",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:27"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "user should be navigated to home page",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:64"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "user can see the logout link",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:68"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "the user should be redirected to the dashboard",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:102"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "secure-login-functionality;ac03-invalid-username-is-rejected",
+        "keyword": "Scenario",
+        "line": 12,
+        "name": "AC03 Invalid username is rejected",
+        "steps": [
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user is on the login page",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:11"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 13,
+            "name": "user enters invalid username \"dummy-unregistered-user\" and password \"DummyPass@123\"",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:31"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 14,
+            "name": "user should be navigated to login page",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:72"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 15,
+            "name": "an authentication error message should be displayed",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:94"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "secure-login-functionality;ac04-invalid-password-is-rejected",
+        "keyword": "Scenario",
+        "line": 17,
+        "name": "AC04 Invalid password is rejected",
+        "steps": [
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user is on the login page",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:11"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 18,
+            "name": "user enters valid username \"dummyuser@example.com\" and password \"WrongPassword@123\"",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:27"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 19,
+            "name": "user should be navigated to login page",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:72"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 20,
+            "name": "an authentication error message should be displayed",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:94"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "secure-login-functionality;ac05-mandatory-field-validation-on-empty-login-attempt",
+        "keyword": "Scenario",
+        "line": 22,
+        "name": "AC05 Mandatory field validation on empty login attempt",
+        "steps": [
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user is on the login page",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:11"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 23,
+            "name": "user clicks Login without entering username and password",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:35"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 24,
+            "name": "mandatory field validation messages should be displayed",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:98"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "secure-login-functionality;ac06-remember-me-persists-login-state",
+        "keyword": "Scenario",
+        "line": 26,
+        "name": "AC06 Remember Me persists login state",
+        "steps": [
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user is on the login page",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:11"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 27,
+            "name": "user selects Remember Me option",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:39"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 28,
+            "name": "user enters valid username \"dummyuser@example.com\" and password \"DummyPass@123\"",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:27"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 29,
+            "name": "user should be navigated to home page",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:64"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 30,
+            "name": "the application should keep the login state according to Remember Me policy",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:122"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "secure-login-functionality;ac07-forgot-password-navigation",
+        "keyword": "Scenario",
+        "line": 32,
+        "name": "AC07 Forgot Password navigation",
+        "steps": [
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user is on the login page",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:11"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 33,
+            "name": "user clicks Forgot Password link",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:43"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 34,
+            "name": "the user should be redirected to the password recovery page",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:118"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "secure-login-functionality;ac08-show-and-hide-password-toggle",
+        "keyword": "Scenario",
+        "line": 36,
+        "name": "AC08 Show and hide password toggle",
+        "steps": [
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user is on the login page",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:11"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 37,
+            "name": "user enters a password and clicks the show password toggle",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:47"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 38,
+            "name": "the password should become visible",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:106"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 39,
+            "name": "user enters a password and clicks the show password toggle",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:47"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 40,
+            "name": "the password should be masked again",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:110"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "secure-login-functionality;ac09-account-lockout-after-repeated-failed-attempts",
+        "keyword": "Scenario",
+        "line": 42,
+        "name": "AC09 Account lockout after repeated failed attempts",
+        "steps": [
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user is on the login page",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:11"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 43,
+            "name": "user exceeds the configured failed login attempt threshold",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:53"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 44,
+            "name": "the user should see the account lockout message",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:114"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "secure-login-functionality;ac10-session-invalidated-on-logout",
+        "keyword": "Scenario",
+        "line": 46,
+        "name": "AC10 Session invalidated on logout",
+        "steps": [
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user is on the login page",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:11"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 47,
+            "name": "user is on the login page",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:11"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 48,
+            "name": "user enters valid username \"dummyuser@example.com\" and password \"DummyPass@123\"",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:27"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 49,
+            "name": "user should be navigated to home page",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:64"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 50,
+            "name": "user logs out from the application",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:60"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 51,
+            "name": "protected pages should require re-authentication after logout",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:127"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "secure-login-functionality;ac11-security-validation-blocks-malicious-payloads",
+        "keyword": "Scenario",
+        "line": 53,
+        "name": "AC11 Security validation blocks malicious payloads",
+        "steps": [
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user is on the login page",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:11"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 54,
+            "name": "user enters valid username \"sql_injection_payload\" and password \"xss_script_payload\"",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:27"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 55,
+            "name": "an authentication error message should be displayed",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:94"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "secure-login-functionality;ac01-login-page-elements-are-displayed",
+        "keyword": "Scenario",
+        "line": 57,
+        "name": "AC01 Login page elements are displayed",
+        "steps": [
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user is on the login page",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:11"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 58,
+            "name": "the login page should display username field, password field and login button",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:80"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 59,
+            "name": "the login page should display remember me, forgot password and show hide password options",
+            "match": {
+              "location": "step-definitions\\loginSteps.ts:87"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "secure-login-functionality",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Secure Login Functionality",
+    "tags": [],
+    "uri": "features\\secure-login.feature"
   }
 ]

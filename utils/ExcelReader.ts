@@ -61,9 +61,7 @@ export class ExcelReader {
         );
 
         if (!row) {
-            throw new Error(
-                `Test case '${testCase}' not found in Excel`
-            );
+            return {} as Record<string, any>;
         }
 
         return row;

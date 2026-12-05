@@ -1,26 +1,87 @@
 {
     "TC01": {
         "username": "admin",
-        "password": "admin123"
+        "password": "admin123",
+        "expectedResult": "Successful login"
     },
     "TC02": {
         "username": "admin",
-        "password": "admin"
+        "password": "admin",
+        "expectedResult": "Invalid login"
     },
     "TC03": {
-        
+        "username": "",
+        "password": "",
+        "expectedResult": "Empty mandatory fields"
     },
     "TC04": {
         "username": "invaliduser",
-        "password": "admin"
+        "password": "admin",
+        "expectedResult": "Invalid username"
     },
     "TC05": {
         "username": "admin",
-        "password": "invalidpassword"
+        "password": "invalidpassword",
+        "expectedResult": "Invalid password"
     },
     "TC06": {
         "username": "",
-        "password": ""
+        "password": "",
+        "expectedResult": "Empty mandatory fields"
+    },
+    "LOGIN_AC01": {
+        "username": "dummyuser@example.com",
+        "password": "DummyPass@123",
+        "expectedResult": "Login page displayed"
+    },
+    "LOGIN_AC02": {
+        "username": "dummyuser@example.com",
+        "password": "DummyPass@123",
+        "expectedResult": "Successful login"
+    },
+    "LOGIN_AC03": {
+        "username": "dummy-unregistered-user",
+        "password": "DummyPass@123",
+        "expectedResult": "Invalid username rejected"
+    },
+    "LOGIN_AC04": {
+        "username": "dummyuser@example.com",
+        "password": "WrongPassword@123",
+        "expectedResult": "Invalid password rejected"
+    },
+    "LOGIN_AC05": {
+        "username": "",
+        "password": "",
+        "expectedResult": "Mandatory validation shown"
+    },
+    "LOGIN_AC06": {
+        "username": "dummyuser@example.com",
+        "password": "DummyPass@123",
+        "expectedResult": "Remember Me enabled"
+    },
+    "LOGIN_AC07": {
+        "username": "",
+        "password": "",
+        "expectedResult": "Forgot Password page opened"
+    },
+    "LOGIN_AC08": {
+        "username": "",
+        "password": "DummyPass@123",
+        "expectedResult": "Password toggle works"
+    },
+    "LOGIN_AC09": {
+        "username": "dummy-locked-user",
+        "password": "wrongPassword",
+        "expectedResult": "Account lockout displayed"
+    },
+    "LOGIN_AC10": {
+        "username": "dummyuser@example.com",
+        "password": "DummyPass@123",
+        "expectedResult": "Logout invalidates session"
+    },
+    "LOGIN_AC11": {
+        "username": "sql_injection_payload",
+        "password": "xss_script_payload",
+        "expectedResult": "Malicious payload blocked"
     }
-       
 }
